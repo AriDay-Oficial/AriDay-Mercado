@@ -2,8 +2,8 @@
   "source": "coingecko",
   "base": "USDT",
   "quote": "ARS",
-  "price": 1625.16,
+  "price": 1624.95,
   "markup": 0.1,
-  "final_rate": 1787.68,
-  "updated_at": "2026-12-26T01:57:40.114Z"
+  "final_rate": 1787.45,
+  "updated_at": "2026-12-26T08:12:20.321Z"
 }
